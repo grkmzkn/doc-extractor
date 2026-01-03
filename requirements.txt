@@ -1,0 +1,21 @@
+# PDF işleme
+pypdf2>=3.0.0
+
+# Metin parçalama
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# HuggingFace
+sentence-transformers>=2.2.0
+
+# Google Gemini - LLM
+google-generativeai>=0.4.0
+
+# Vector veritabanı
+chromadb>=0.4.0
+
+# Ortam değişkenleri
+python-dotenv>=1.0.0
+
+# PyTorch (sentence-transformers için gerekli)
+torch>=2.0.0
