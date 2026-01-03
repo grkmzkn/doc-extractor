@@ -3,7 +3,7 @@
 PDF belgelerinden soru-cevap yapabilen bir RAG (Retrieval-Augmented Generation) sistemi.
 
 **🔹 Embedding:** HuggingFace (Yerel, Ücretsiz)  
-**🔹 LLM:** Google Gemini 2.0 Flash (Ücretsiz Tier)
+**🔹 LLM:** Google Gemini 2.5 Flash
 
 ## 🏗️ Mimari
 
@@ -34,17 +34,16 @@ PDF belgelerinden soru-cevap yapabilen bir RAG (Retrieval-Augmented Generation) 
 
 ```
 doc-extractor/
-├── main.py                 # Ana uygulama
 ├── requirements.txt        # Python bağımlılıkları
 ├── .env                    # API anahtarları (oluşturmanız gerekir)
-├── .env.example           # Örnek .env dosyası
 ├── src/
 │   ├── __init__.py
-│   ├── pdf_loader.py      # PDF yükleme modülü
-│   ├── text_splitter.py   # Metin parçalama modülü
-│   ├── vector_store.py    # HuggingFace Embedding & ChromaDB
-│   └── rag_chain.py       # Google Gemini soru-cevap modülü
-└── chroma_db_*/           # Vector veritabanı (otomatik oluşur)
+│   ├── main.py             # Ana uygulama
+│   ├── pdf_loader.py       # PDF yükleme modülü
+│   ├── text_splitter.py    # Metin parçalama modülü
+│   ├── vector_store.py     # HuggingFace Embedding & ChromaDB
+│   └── rag_chain.py        # Google Gemini soru-cevap modülü
+└── chroma_db_*/            # Vector veritabanı (otomatik oluşur)
 ```
 
 ## 🚀 Kurulum
@@ -85,7 +84,7 @@ python main.py
 ============================================================
 📚 PDF RAG SİSTEMİ - Kullanım Kılavuzu Asistanı
    🔹 Embedding: HuggingFace (Yerel, Ücretsiz)
-   🔹 LLM: Google Gemini 2.0 Flash
+   🔹 LLM: Google Gemini 2.5 Flash
 ============================================================
 
 🔧 Ortam Kontrolü:
@@ -126,8 +125,8 @@ chunks = create_chunks(
 ```python
 rag_chain = RAGChain(
     vector_store=vector_store,
-    model_name="gemini-2.0-flash"  # Önerilen (hızlı ve ücretsiz)
-    # Alternatifler: "gemini-1.5-pro", "gemini-1.5-flash"
+    model_name="gemini-2.5-flash"  # Önerilen (hızlı ve ücretsiz)
+    # Alternatifler: "gemini-2.0-flash", "gemini-1.5-pro"
 )
 ```
 
